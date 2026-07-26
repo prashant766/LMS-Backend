@@ -175,13 +175,132 @@
         body.dark tbody tr:hover{background:#1a2131}
         body.dark thead th{border-color:var(--panel-border)}
 
-        @media(max-width:820px){
-            body{flex-direction:column}
-            .sidebar{width:100%;flex-direction:row;align-items:center;padding:16px 20px}
-            .brand-sub{display:none}
-            .nav-group{flex-direction:row}
-            .content{padding:32px 20px}
+        @media (max-width: 900px){
+
+            body{
+                flex-direction:column;
+            }
+
+            .sidebar{
+                width:100%;
+                padding:15px;
+                border-right:none;
+                border-bottom:1px solid var(--panel-border);
+                display:flex;
+                flex-wrap:wrap;
+                align-items:center;
+                justify-content:space-between;
+            }
+
+            .brand{
+                margin-bottom:0;
+            }
+
+            .brand-sub{
+                display:none;
+            }
+
+            #themeToggle{
+                margin:0;
+            }
+
+            .nav-group{
+                width:100%;
+                display:flex;
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:10px;
+                margin-top:18px;
+            }
+
+            .nav-btn{
+                flex:1 1 140px;
+                justify-content:center;
+                padding:12px;
+            }
+
+            .content{
+                padding:25px 15px;
+            }
+
+            .welcome-row{
+                flex-direction:column;
+                align-items:flex-start;
+                gap:15px;
+            }
+
+            .stat-grid{
+                grid-template-columns:1fr;
+            }
+
+            .form-card{
+                max-width:100%;
+            }
+
+            .glass{
+                padding:22px;
+            }
+
+            .page-title{
+                font-size:28px;
+            }
+
+            .table-wrap{
+                overflow-x:auto;
+            }
+
+            table{
+                min-width:650px;
+            }
+
+            .auth-card{
+                max-width:100%;
+            }
+
+            .field input{
+                font-size:16px;
+            }
+
+            .btn-glow{
+                font-size:16px;
+            }
         }
+
+        @media (max-width:600px){
+
+            .content{
+                padding:18px 12px;
+            }
+
+            .page-title{
+                font-size:22px;
+            }
+
+            .welcome-row h2{
+                font-size:22px;
+            }
+
+            .avatar{
+                width:56px;
+                height:56px;
+                font-size:22px;
+            }
+
+            .stat-card .num{
+                font-size:30px;
+            }
+
+            .nav-btn{
+                font-size:13px;
+                flex:1 1 45%;
+            }
+
+            .glass{
+                border-radius:16px;
+                padding:18px;
+            }
+        }
+
     </style>
 </head>
 <body>
