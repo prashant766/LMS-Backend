@@ -52,7 +52,7 @@ public class SecurityConfig {
         config.setAllowedOrigins(List.of(
                 "http://localhost:8080",
                 "http://127.0.0.1:5500",
-                "https://quiet-pothos-d5a638.netlify.app"
+                "https://shelfylibraryhub.netlify.app"
         ));
 
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
